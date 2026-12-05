@@ -1,0 +1,20 @@
+
+font-family = "Iosevka Nerd Font"
+theme = 0x96f
+
+# -- Nice themes
+# Monokai Pro Light Sun
+# Black Metal (Bathory)
+# Verdigris is also really nice
+
+font-size = 14
+
+# Line height
+adjust-cell-height = +10%
+
+# -- Transparency and blur
+# background-opacity = 0.9
+# background-blur = true
+
+# -- Bazzite startup command
+command = /home/linuxbrew/.linuxbrew/bin/zsh -ic "fastfetch; exec zsh"
