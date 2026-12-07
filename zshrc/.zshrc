@@ -116,3 +116,6 @@ export PATH="$HOME/.local/bin:$PATH"
 
 # Fastfetch
 'fastfetch'
+
+# Start starship
+eval "$(starship init zsh)"
