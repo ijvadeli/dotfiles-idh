@@ -13,4 +13,4 @@ select = "underline"
 hidden = false
 
 [editor.soft-wrap]
-enable = false
+enable = true
