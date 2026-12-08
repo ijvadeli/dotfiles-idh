@@ -1,11 +1,14 @@
 
-font-family = "FantasqueSansM Nerd Font"
-theme = Bluloco Dark
+font-family = "ZedMono Nerd Font"
+theme = Monokai Pro
 
 # -- Nice themes
 # Monokai Pro Light Sun
 # Black Metal (Bathory)
-# Verdigris is also really nice
+# Verdigris
+# Bluloco Dark
+# Belafonte Day
+# Fideloper
 
 font-size = 14
 
@@ -15,6 +18,23 @@ adjust-cell-height = +10%
 # -- Transparency and blur
 # background-opacity = 0.75
 # background-blur = true
+
+# -- Keybinds
+# Navigation between splits
+keybind = alt+h=goto_split:left
+keybind = alt+j=goto_split:down
+keybind = alt+k=goto_split:up
+keybind = alt+l=goto_split:right
+
+# Creating new splits
+keybind = shift+alt+j=new_split:down
+keybind = shift+alt+l=new_split:right
+
+# Resize splits
+keybind = alt+arrow_down=resize_split:down,10
+keybind = alt+arrow_left=resize_split:left,10
+keybind = alt+arrow_right=resize_split:right,10
+keybind = alt+arrow_up=resize_split:up,10
 
 # -- Bazzite startup command
 command = /home/linuxbrew/.linuxbrew/bin/zsh
