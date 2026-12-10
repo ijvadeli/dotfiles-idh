@@ -1,6 +1,9 @@
 
-font-family = "ZedMono Nerd Font"
-theme = Monokai Pro
+# -- Bazzite startup command
+command = /home/linuxbrew/.linuxbrew/bin/zsh
+
+font-family = "Iosevka Nerd Font"
+theme = Guezwhoz
 
 # -- Nice themes
 # Monokai Pro Light Sun
@@ -35,6 +38,3 @@ keybind = alt+arrow_down=resize_split:down,10
 keybind = alt+arrow_left=resize_split:left,10
 keybind = alt+arrow_right=resize_split:right,10
 keybind = alt+arrow_up=resize_split:up,10
-
-# -- Bazzite startup command
-command = /home/linuxbrew/.linuxbrew/bin/zsh
