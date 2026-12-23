@@ -1,9 +1,15 @@
 
-# -- Bazzite startup command
-command = /home/linuxbrew/.linuxbrew/bin/zsh
+# -- Bazzite startup command for zsh
+# command = /home/linuxbrew/.linuxbrew/bin/zsh
+# -- Startup command for fish
+command = fish
 
 font-family = "Iosevka Nerd Font"
-theme = Guezwhoz
+font-size = 14
+# Line height
+adjust-cell-height = +10%
+
+theme = Gruvbox Dark Hard
 
 # -- Nice themes
 # Monokai Pro Light Sun
@@ -12,11 +18,6 @@ theme = Guezwhoz
 # Bluloco Dark
 # Belafonte Day
 # Fideloper
-
-font-size = 14
-
-# Line height
-adjust-cell-height = +10%
 
 # -- Transparency and blur
 # background-opacity = 0.75

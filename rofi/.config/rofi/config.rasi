@@ -2,7 +2,6 @@
 
 configuration {
     show-icons: true;
-    icon-theme: "elementary-xfce";
     font: "Iosevka Nerd Font 16";
     display-drun: "Search";
     matching: "prefix";
