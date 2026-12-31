@@ -9,7 +9,7 @@ font-size = 14
 # Line height
 adjust-cell-height = +10%
 
-theme = Gruvbox Dark Hard
+theme = iTerm2 Solarized Dark
 
 # -- Nice themes
 # Monokai Pro Light Sun

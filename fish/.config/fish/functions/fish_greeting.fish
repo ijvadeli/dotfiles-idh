@@ -1,6 +1,6 @@
 function fish_greeting
     # Display fish logo
-    logo
+    fish_logo
 
     # Welcome message
     set_color blue

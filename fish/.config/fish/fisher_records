@@ -1,0 +1,2 @@
+plugin=jorgebucaran/fisher commit=65805ab file=~/.config/fish/functions/fisher.fish file=~/.config/fish/completions/fisher.fish
+plugin=laughedelic/fish_logo commit=dc6a408 file=~/.config/fish/functions/fish_logo.fish file=~/.config/fish/completions/fish_logo.fish
